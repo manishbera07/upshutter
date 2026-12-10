@@ -1,0 +1,43 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Bootstrap Next.js",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"create-next-app@latest",
+				".",
+				"--ts",
+				"--tailwind",
+				"--eslint",
+				"--app",
+				"--src-dir",
+				"--use-npm",
+				"--import-alias",
+				"@/*",
+				"--yes"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Bootstrap Next.js app",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"create-next-app@latest",
+				".",
+				"--ts",
+				"--tailwind",
+				"--eslint",
+				"--app",
+				"--src-dir",
+				"--use-npm",
+				"--yes"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
