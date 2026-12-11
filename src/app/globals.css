@@ -268,7 +268,6 @@ button, input, select, textarea { font: inherit; }
 .route-loading { min-height: 46vh; display: flex; align-items: center; justify-content: center; gap: 12px; color: #687084; font-size: 11px; }
 .route-loading__line { width: 30px; height: 2px; background: #7658df; animation: loading-sweep 1s ease-in-out infinite alternate; }
 @keyframes loading-sweep { to { transform: scaleX(.35); opacity: .45; } }
-.reveal { height: 100%; }
 .page-transition { animation: page-arrive .24s ease-out both; }
 @keyframes page-arrive { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
