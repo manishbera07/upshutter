@@ -2,39 +2,34 @@
 	"version": "2.0.0",
 	"tasks": [
 		{
-			"label": "Bootstrap Next.js",
+			"label": "Upshutter: Dev server",
 			"type": "shell",
-			"command": "npx",
+			"command": "npm",
 			"args": [
-				"create-next-app@latest",
-				".",
-				"--ts",
-				"--tailwind",
-				"--eslint",
-				"--app",
-				"--src-dir",
-				"--use-npm",
-				"--import-alias",
-				"@/*",
-				"--yes"
+				"run",
+				"dev"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Upshutter: Production build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
 			],
 			"isBackground": false,
 			"problemMatcher": []
 		},
 		{
-			"label": "Bootstrap Next.js app",
+			"label": "Upshutter: Lint",
 			"type": "shell",
-			"command": "npx",
+			"command": "npm",
 			"args": [
-				"create-next-app@latest",
-				".",
-				"--ts",
-				"--tailwind",
-				"--eslint",
-				"--app",
-				"--src-dir",
-				"--use-npm",
-				"--yes"
+				"run",
+				"lint"
 			],
 			"isBackground": false,
 			"problemMatcher": []
